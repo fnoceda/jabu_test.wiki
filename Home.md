@@ -23,7 +23,7 @@ utils
 app
 ```
 app: llamada principal al programa
-locator: Inyeccion de dependcias
+locator: Inyección de dependencias
 router_handler: handler de las rutas
 router: Rutas de la app
 ```
