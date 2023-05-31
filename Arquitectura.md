@@ -3,8 +3,9 @@
 2. GetIt como inyector de dependencias.
 3. Patrón repositorio para el origen de datos ya sea local y/o remoto.
 4. Se utiliza un paquete local para el CustomListView con su modelos y dependencias.
-5. Se utiliza Fluro para la navegación, previendo que el proyecto deba ser migrado a Web se implementa navegación por Query String.
+5. Fluro para la navegación, previendo que el proyecto deba ser migrado a Web se implementa navegación por Query String.
 6. Se utiliza Isar como base de datos local.
+7. Para el origen de datos remoto se utiliza graphql_flutter
 ```
 app
 data
