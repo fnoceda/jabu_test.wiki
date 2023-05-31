@@ -1,9 +1,5 @@
-
-
-
-TEST
-
 Arquitectura
+
 ```
 app
 data
@@ -21,4 +17,13 @@ presentation
     widgets
 utils
     etensions
+```
+
+
+app
+```
+app: llamada principal al programa
+locator: Inyeccion de dependcias
+router_handler: handler de las rutas
+router: Rutas de la app
 ```
