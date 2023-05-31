@@ -1,3 +1,6 @@
+
+Se utiliza Bloc como gestor de estados, GetIt como inyector de dependencias, patrón repositorio para el origen de datos ya sea local y/o remoto
+
 ```
 app
 data
