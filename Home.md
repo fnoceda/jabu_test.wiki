@@ -9,7 +9,7 @@ Engine • revision b4fb11214d
 Tools • Dart 3.0.1 • DevTools 2.23.1
 ```
 
-Dispositivos empleados en las pruebas
+### Dispositivos empleados en las pruebas
 ```
 Samsung Galaxy A22, Modelo SM-A225M, Android 12
 IOS iPhone 6s, Modelo MKQ82LL/A, Version 15.7.5
