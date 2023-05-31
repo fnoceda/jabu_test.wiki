@@ -26,3 +26,11 @@ locator: Inyección de dependencias
 router_handler: handler de las rutas
 router: Rutas de la app
 ```
+
+### data
+```
+models: modelos necesarios para las respuestas
+repository: Abstraccion de Origenes de datos 
+services: Servicios adicionales
+sources: Implementaciones de los origenes de datos
+```
