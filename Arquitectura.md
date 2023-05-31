@@ -14,7 +14,7 @@ presentation
     pages
     widgets
 utils
-    etensions
+    extensions
 ```
 
 ### app
@@ -28,7 +28,25 @@ router: Rutas de la app
 ### data
 ```
 models: modelos necesarios para las respuestas
-repository: Abstraccion de Origenes de datos 
+repository: Abstracción de Orígenes de datos 
 services: Servicios adicionales
-sources: Implementaciones de los origenes de datos
+sources: Implementaciones de los orígenes de datos
+```
+
+### domain
+```
+blocs: contiene la logica de la aplicacion 
+models: Contiene a las entidades de la aplicacion 
+repository: Contiene al repositorio de datos que la aplicación utiliza 
+```
+
+### presentation
+```
+cubit: contiene los gestores de estado para las paginas
+pages: contiene a las paginas o vistas de la aplicación
+widgets: contiene los widgets propios de a aplicación
+```
+### utils
+```
+extensions: contiene extensiones que se utilizan en la aplicación
 ```
