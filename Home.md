@@ -19,9 +19,7 @@ utils
     etensions
 ```
 
-#app
-
-app
+# app
 ```
 app: llamada principal al programa
 locator: Inyección de dependencias
