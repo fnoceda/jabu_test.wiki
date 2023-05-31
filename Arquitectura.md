@@ -1,5 +1,7 @@
 
-Se utiliza Bloc como gestor de estados, GetIt como inyector de dependencias, patrón repositorio para el origen de datos ya sea local y/o remoto
+1. Se utiliza Bloc como gestor de estados
+2. GetIt como inyector de dependencias
+3. Patrón repositorio para el origen de datos ya sea local y/o remoto
 
 ```
 app
