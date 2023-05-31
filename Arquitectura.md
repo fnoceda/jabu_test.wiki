@@ -2,7 +2,7 @@
 1. Se utiliza Bloc como gestor de estados
 2. GetIt como inyector de dependencias
 3. Patrón repositorio para el origen de datos ya sea local y/o remoto
-
+4. Se utiliza un paquete local para el listview con su modelos y dependencias
 ```
 app
 data
